@@ -1,6 +1,6 @@
-# Bosgame M5 (AMD Strix Halo / Radeon 8060S) — 107 GiB Unified GPU + ROCm 7.1 + Local Voice Stack
+# AMD Ryzen AI Max+ 395 (128 GB / Radeon 8060S) — 107 GiB Unified GPU + ROCm 7.1 + Local Voice Stack
 
-Turn a compact **Bosgame M5** (AMD Ryzen AI Max+ 395 w/ Radeon 8060S, 128 GB unified LPDDR5X) into a quiet, low-power local AI machine with **~107 GiB of unlocked GPU-addressable unified memory**, **PyTorch + ROCm 7.1**, and an always-on **offline STT + TTS voice stack** (`< 4 GB RAM`, zero VRAM footprint).
+Turn any 128 GB **AMD Ryzen AI Max+ 395** (Strix Halo / Radeon 8060S) mini-PC or laptop — tested on a **Bosgame M5** — into a quiet, low-power local AI machine with **~107 GiB of unlocked GPU-addressable unified memory**, **PyTorch + ROCm 7.1**, and an always-on **offline STT + TTS voice stack** (`< 4 GB RAM`, zero VRAM footprint).
 
 > **Lab note:** Verified on Ubuntu 26.04.1 LTS (kernel 7.0) with PyTorch `2.13.0+rocm7.1` (`HIP 7.1.52802`) running live local multimodal pipelines (Qwen-Image, Hunyuan3D-2) alongside CPU-resident Faster-Whisper Large-v3-Turbo & Piper neural TTS. Full write-up at **[batschu.com/recipes/bosgame-m5-strix-halo/](https://batschu.com/recipes/bosgame-m5-strix-halo/)**.
 

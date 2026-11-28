@@ -1,0 +1,13 @@
+[Unit]
+Description=AMD TTM/GTT shared memory limit for the BOSGAME M5 iGPU
+Documentation=file:///usr/local/sbin/bosgame-gpu-mem
+After=systemd-modules-load.service local-fs.target
+ConditionPathExists=/proc/meminfo
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/sbin/bosgame-gpu-mem apply
+
+[Install]
+WantedBy=multi-user.target
